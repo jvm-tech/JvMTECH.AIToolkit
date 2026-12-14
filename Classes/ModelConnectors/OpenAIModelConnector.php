@@ -39,7 +39,7 @@ class OpenAIModelConnector extends AbstractModelConnector
             ],
         ]);
 
-        $text = trim($result->choices[0]->message->content, '"');
+        $text = trim($result->choices[0]->message->content ?? '', '"');
 
         return PredictionResult::create($text)->withTokens($result->usage->promptTokens, $result->usage->completionTokens);
     }

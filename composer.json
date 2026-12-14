@@ -14,8 +14,8 @@
         "neos/neos": "^9.0",
         "neos/seo": "*",
         "neos/neos-ui": "^9.0",
-        "league/html-to-markdown": "~5.1.1",
-        "openai-php/client": "^v0.10"
+        "league/html-to-markdown": "~5.2.0",
+        "openai-php/client": "^v0.22.0"
     },
     "autoload": {
         "psr-4": {
